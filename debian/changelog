@@ -1,3 +1,9 @@
+adguard-tray (2.4.2-1) unstable; urgency=medium
+
+  * Package upstream 2.4.2.
+
+ -- Jochem Kuipers <jochem@kuipers.cc>  Tue, 08 Dec 2026 05:53:41 +0000
+
 adguard-tray (2.4.1-1) unstable; urgency=medium
 
   * Package upstream 2.4.1.
